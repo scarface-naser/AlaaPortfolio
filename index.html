@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Alaa Essa</title>
+    <style>
+      .energy-animation {
+        font-size: 40px;
+        color: #4ed9ff;
+        text-align: center;
+        margin-top: 20px;
+        animation: pulseEnergy 1.5s infinite ease-in-out;
+      }
+
+      @keyframes pulseEnergy {
+        0% {
+          transform: scale(1);
+          opacity: 0.7;
+          text-shadow: 0 0 10px #4e9eff, 0 0 20px #4e9eff;
+        }
+        50% {
+          transform: scale(1.1);
+          opacity: 1;
+          text-shadow: 0 0 20px #4e9eff, 0 0 40px #4e9eff;
+        }
+        100% {
+          transform: scale(1);
+          opacity: 0.7;
+          text-shadow: 0 0 10px #4e9eff, 0 0 20px #4e9eff;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="#" class="logo">Alaa Essa Rashw</a>
+      <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+      <nav class="navigation" id="navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <br />
+    <br />
+    <section class="main">
+      <div>
+        <h2>Hello, I'm Alaa<br /><span>Energy Engineer </span></h2>
+        <h3>
+          Passionate about creating sustainable and efficient energy solutions
+        </h3>
+        <a href="#projects" class="main-btn">View my work</a>
+        <!-- Animated element -->
+        <div class="energy-animation">⚡🌞</div>
+        <div class="energy-animation">Clear Energy</div>
+      </div>
+    </section>
+
+    <section class="cards" id="services">
+      <h2 class="title">Services</h2>
+      <div class="content">
+        <div class="card">
+          <div class="icon">
+            <i class="fas fa-solar-panel"></i>
+          </div>
+          <div class="info">
+            <h3>Renewable energy</h3>
+            <p>
+              Dedicated to advancing clean and sustainable energy solutions,
+              with expertise in solar, wind, and energy efficiency systems to
+              support a greener future.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <div class="info">
+            <h3>Electric Field</h3>
+            <p>
+              Strong foundation in electrical engineering principles, including
+              power generation, transmission, and distribution, with an emphasis
+              on integrating renewable energy sources into modern grids.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="icon">
+            <i class="fas fa-oil-can"></i>
+          </div>
+          <div class="info">
+            <h3>Petroleum</h3>
+            <p>
+              Knowledge of petroleum engineering concepts, with an understanding
+              of energy extraction methods and the importance of transitioning
+              toward sustainable alternatives.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="icon">
+            <i class="fas fa-language"></i>
+          </div>
+          <div class="info">
+            <h3>English Teacher and Translator</h3>
+            <p>
+              Experienced in teaching English and providing accurate
+              translations, supporting effective communication across cultures
+              and professional fields.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <h2 class="title">Projects</h2>
+      <div class="content">
+        <a href="./project1.html" style="text-decoration: none; color: inherit">
+          <div class="project-card">
+            <div class="project-video">
+              <img
+                src="images/Water_project/1.jpg"
+                alt="Project preview"
+                style="width: 100%; height: auto; object-fit: contain"
+              />
+            </div>
+            <div class="project-info">
+              <p class="project-category">Water well project</p>
+              <strong class="project-title">
+                <span>Modern Water well project</span>
+              </strong>
+            </div>
+          </div>
+        </a>
+
+        <a href="./project2.html" style="text-decoration: none; color: inherit">
+          <div class="project-card">
+            <div class="project-video">
+              <img
+                src="images/project2/1.jpg"
+                alt="Project preview"
+                style="width: 100%; height: auto; object-fit: contain"
+              />
+            </div>
+            <div class="project-info">
+              <p class="project-category">Kesk Company</p>
+              <strong class="project-title">
+                <span>Kesk Company Project Clear Energy</span>
+              </strong>
+            </div>
+          </div>
+        </a>
+
+        <a href="./project3.html" style="text-decoration: none; color: inherit">
+          <div class="project-card">
+            <div class="project-video">
+              <img
+                src="images/project3/1.jpg"
+                alt="Project preview"
+                style="width: 100%; height: auto; object-fit: contain"
+              />
+            </div>
+            <div class="project-info">
+              <p class="project-category">Residential Project – Sinjar</p>
+              <strong class="project-title">
+                <span>First Residential Project – Sinjar </span>
+              </strong>
+            </div>
+          </div>
+        </a>
+
+        <a href="./project4.html" style="text-decoration: none; color: inherit">
+          <div class="project-card">
+            <div class="project-video">
+              <img
+                src="images/project4/1.jpg"
+                alt="Project preview"
+                style="width: 100%; height: auto; object-fit: contain"
+              />
+            </div>
+            <div class="project-info">
+              <p class="project-category">Spring of 2023</p>
+              <strong class="project-title">
+                <span>Senior design project, Spring of 2023 </span>
+              </strong>
+            </div>
+          </div>
+        </a>
+        <a href="./project5.html" style="text-decoration: none; color: inherit">
+          <div class="project-card">
+            <div class="project-video">
+              <img
+                src="images/project5/1.jpg"
+                alt="Project preview"
+                style="width: 100%; height: auto; object-fit: contain"
+              />
+            </div>
+            <div class="project-info">
+              <p class="project-category">Cement factory</p>
+              <strong class="project-title">
+                <span>Sinjar Cement factory, Summer 2023 </span>
+              </strong>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="cards contact" id="contact">
+      <h2 class="title">Let's work together</h2>
+      <div class="content">
+        <div class="card">
+          <div class="icon">
+            <i class="fas fa-phone"></i>
+          </div>
+          <div class="info">
+            <h3>
+              <a
+                href="https://wa.me/9647828963228"
+                target="_blank"
+                style="text-decoration: none; color: black"
+                >WhatsApp</a
+              >
+            </h3>
+          </div>
+        </div>
+        <div class="card">
+          <div class="icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="info">
+            <h3>
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=alaae2026@gmail.com"
+                target="_blank"
+                style="text-decoration: none; color: black"
+              >
+                Email
+              </a>
+            </h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-title">Copyrights @ <span>Alaa Essa</span></p>
+    </footer>
+
+    <script>
+      const toggle = document.getElementById("menu-toggle");
+      const nav = document.getElementById("navigation");
+      toggle.addEventListener("click", () => {
+        nav.classList.toggle("active");
+      });
+      // animation
+      window.addEventListener("load", () => {
+        document.body.classList.add("loaded");
+      });
+    </script>
+  </body>
+</html>

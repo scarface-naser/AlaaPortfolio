@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>More About Our Project</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      /* Header same as home page */
+      header {
+        background: #000;
+        color: #fff;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      header a.logo {
+        font-size: 1.5rem;
+        text-decoration: none;
+        color: white;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+      }
+      nav a:hover {
+        color: #ffcc00;
+      }
+
+      /* Project details */
+      .project-details {
+        padding: 20px;
+        background: #111;
+        color: white;
+        text-align: center;
+      }
+
+      .project-details h2 {
+        margin-bottom: 10px;
+      }
+     body{
+  background-color: #353535;
+      background-color: ;
+     }
+      /* Slider */
+  .slider {
+  position: relative;
+  max-width: 1000px;
+  margin: 20px auto;
+  overflow: hidden;
+  height: 400px; /* Set fixed slider height */
+  /* background-color: #353535; */
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  height: 100%;
+}
+
+.slide {
+  min-width: 100%;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Keeps aspect ratio without cropping */
+  display: block;
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  font-size: 18px;
+  z-index: 10;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+.discription{
+  color: #fff;
+  padding: 10px;
+}
+.discription h2{
+  text-align: center;
+  padding-bottom: 5px;
+}
+
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <a href="index.html" class="logo">Alaa Essa Rashw</a>
+      <nav>
+        <a href="index.html">Home</a>
+  
+      </nav>
+    </header>
+    <br />
+    <br />
+    <br />
+    <br />
+    <!-- Project Details -->
+ <!-- Slider -->
+  <div class="slider">
+    <div class="slides">
+      <!-- Slide 1 -->
+      <div class="slide">
+        <img src="images/project2/1.jpg" alt="Project Image 1" />
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img src="images/project2/2.jpg" alt="Project Image 2" />
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide">
+        <img src="images/project2/3.jpg" alt="Project Image 3" />
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="slide">
+        <img src="images/project2/4.jpg" alt="Project Image 4" />
+      </div>
+            <!-- Slide 5 -->
+      <div class="slide">
+        <img src="images/project2/4.jpg" alt="Project Image 4" />
+      </div>
+    </div>
+
+    <!-- Slider Controls (outside .slides) -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+</section>
+
+<div class="discription">
+        <h2>Kesk Company</h2>
+        <p style="display: inline-block; font-size: 16px; line-height: 1.6; max-width: 100%; text-align: justify; font-family: Arial, sans-serif; margin: 15px 0;">
+          I participated in the installation of two hybrid energy systems, each with a capacity of 14 kW, for Dana Gaz, an oil and gas company based in Chamchamal. This project marked my first on-site assignment with Kesk Company, and it was an invaluable opportunity to gain both technical and field experience.
+
+My responsibilities were diverse, as I worked closely with the lead engineer as an assistant while also taking on practical duties as a technician. This dual role allowed me to contribute to both the design and execution phases of the project. From preparing equipment and ensuring accurate installation to monitoring performance and troubleshooting during setup, I was deeply engaged in every stage of the work.
+
+The systems were installed in line with the highest engineering standards, ensuring efficiency, safety, and long-term reliability. Beyond the technical aspects, the project also provided me with the chance to strengthen my teamwork, communication, and problem-solving skills in a real-world industrial environment.
+
+Overall, this experience not only expanded my technical expertise in hybrid systems but also gave me a solid foundation for future projects, reinforcing my passion for developing sustainable energy solutions in the oil and gas sector.
+        </p>
+      </section>
+</div>
+
+<script>
+  let currentIndex = 0;
+  const slides = document.querySelectorAll(".slide");
+  const slidesContainer = document.querySelector(".slides");
+  const totalSlides = slides.length;
+
+  function updateSlider() {
+    slidesContainer.style.transform =
+      "translateX(-" + currentIndex * 100 + "%)";
+  }
+
+  document.querySelector(".next").addEventListener("click", () => {
+    currentIndex = (currentIndex + 1) % totalSlides;
+    updateSlider();
+  });
+
+  document.querySelector(".prev").addEventListener("click", () => {
+    currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+    updateSlider();
+  });
+
+  // Auto-slide every 4 seconds
+  setInterval(() => {
+    currentIndex = (currentIndex + 1) % totalSlides;
+    updateSlider();
+  }, 4000);
+</script>
+  </body>
+</html>
